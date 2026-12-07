@@ -60,9 +60,9 @@ export const DIALOGUE = {
 export const HOTSPOTS = {
   door: { x: 256, y: 522, w: 92, h: 118, label: 'Tower door' },
   telescope: { x: 420, y: 512, w: 150, h: 108, label: 'Telescope on the sill' },
-  chest: { x: 978, y: 566, w: 152, h: 88, label: 'Old wooden chest' },
+  chest: { x: 978, y: 542, w: 152, h: 88, label: 'Old wooden chest' },
   lampRoom: { x: 262, y: 132, w: 84, h: 74, label: 'Lamp room' },
-  keySpot: { x: 930, y: 618, w: 60, h: 34, label: 'Something glints…' },
+  keySpot: { x: 930, y: 596, w: 60, h: 34, label: 'Something glints…' },
   gull: { cx: 828, cy: 178, r: 52, label: 'A laughing gull' },
 };
 
